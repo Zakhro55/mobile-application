@@ -1,0 +1,13 @@
+12-12 02:21:27.854 D/Task3Lifecycle(31512): ON_START
+12-12 02:21:27.854 D/Task3Lifecycle(31512): addObserver (1)
+12-12 02:21:34.753 D/Task3Lifecycle(31512): removeObserver (1)
+12-12 02:21:35.931 D/Task3Lifecycle(31512): ON_START
+12-12 02:21:35.931 D/Task3Lifecycle(31512): addObserver (2)
+12-12 02:21:37.115 D/Task3Lifecycle(31512): removeObserver (2)
+12-12 02:21:38.309 D/Task3Lifecycle(31512): ON_START
+12-12 02:21:38.309 D/Task3Lifecycle(31512): addObserver (3)
+12-12 02:21:39.546 D/Task3Lifecycle(31512): removeObserver (3)
+12-12 02:21:45.059 D/Task3Lifecycle(31512): ON_START
+12-12 02:21:45.060 D/Task3Lifecycle(31512): addObserver (4)
+12-12 02:21:48.322 D/Task3Lifecycle(31512): ON_STOP
+12-12 02:21:48.507 D/Task3Lifecycle(31512): ON_START

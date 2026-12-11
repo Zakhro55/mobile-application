@@ -1,0 +1,4 @@
+12-12 02:14:43.294 D/Task1Splash(25618): captured: wait started
+12-12 02:14:43.295 D/Task1Splash(25618): updated: wait started
+12-12 02:14:45.318 D/Task1Splash(25618): captured lambda called -> v0
+12-12 02:14:45.318 D/Task1Splash(25618): updated lambda called -> v3

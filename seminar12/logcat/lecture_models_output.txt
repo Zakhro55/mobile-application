@@ -1,0 +1,36 @@
+a.png
+  recompose: Success(image=bytes)
+  recompositions: 1
+b.txt
+  recompose: Error
+  recompositions: 1
+A.addObserver(observer)
+A.removeObserver(observer)
+B.addObserver(observer)
+B.removeObserver(observer)
+index         : [0, 0, 1, 2, 3, 4, 5, 3, 1, 0]
+direct read   : 9 recompositions
+derivedStateOf: 3 recompositions
+captured      -> onTimeout v1
+updatedState  -> onTimeout v3
+attempt 1 (direct call), commits=false
+  analytics.userType = premium
+attempt 2 (SideEffect), commits=false
+attempt 3 (SideEffect), commits=true
+  analytics.userType = premium
+distinct -> false
+distinct -> true
+  sendScrolledPastFirstItemEvent()
+distinct -> false
+distinct -> true
+  sendScrolledPastFirstItemEvent()
+pulse after 100 ms
+pulse after 100 ms
+effect(100) cancelled
+pulse after 50 ms
+pulse after 50 ms
+effect(50) cancelled
+keys = []            restarts: 1
+keys = [owner]       restarts: 2
+keys = [owner, tick] restarts: 4
+

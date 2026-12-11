@@ -1,0 +1,20 @@
+12-12 02:30:17.862 D/Task6ProduceState(16523): ImageBox recomposition 1: Loading
+12-12 02:30:17.900 D/Task6ProduceState(16523): producer started for cat.png
+12-12 02:30:18.420 D/Task6ProduceState(16523): value = Success(image=image from cat.png)
+12-12 02:30:18.437 D/Task6ProduceState(16523): ImageBox recomposition 2: Success(image=image from cat.png)
+12-12 02:30:19.436 D/Task6ProduceState(16523): set the same value again
+12-12 02:30:23.796 D/Task6ProduceState(16523): ImageBox recomposition 3: Success(image=image from cat.png)
+12-12 02:30:23.812 D/Task6ProduceState(16523): finally: producer for cat.png stopped
+12-12 02:30:23.812 D/Task6ProduceState(16523): producer started for notes.txt
+12-12 02:30:23.830 D/Task6ProduceState(16523): ImageBox recomposition 4: Loading
+12-12 02:30:24.319 D/Task6ProduceState(16523): value = Error
+12-12 02:30:24.323 D/Task6ProduceState(16523): ImageBox recomposition 5: Error
+12-12 02:30:25.335 D/Task6ProduceState(16523): set the same value again
+12-12 02:30:30.415 D/Task6ProduceState(16523): ImageBox recomposition 6: Error
+12-12 02:30:30.429 D/Task6ProduceState(16523): finally: producer for notes.txt stopped
+12-12 02:30:30.429 D/Task6ProduceState(16523): producer started for dog.png
+12-12 02:30:30.444 D/Task6ProduceState(16523): ImageBox recomposition 7: Loading
+12-12 02:30:30.947 D/Task6ProduceState(16523): value = Success(image=image from dog.png)
+12-12 02:30:30.964 D/Task6ProduceState(16523): ImageBox recomposition 8: Success(image=image from dog.png)
+12-12 02:30:31.956 D/Task6ProduceState(16523): set the same value again
+12-12 02:30:57.969 D/Task6ProduceState(16523): finally: producer for dog.png stopped
