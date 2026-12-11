@@ -1,0 +1,6 @@
+12-12 02:24:54.334 D/Task4Analytics( 7927): SideEffect run 1: Analytics.userType = free
+12-12 02:24:58.995 D/Task4Analytics( 7927): SideEffect run 2: Analytics.userType = free
+12-12 02:25:00.220 D/Task4Analytics( 7927): SideEffect run 3: Analytics.userType = free
+12-12 02:25:01.504 D/Task4Analytics( 7927): SideEffect run 4: Analytics.userType = free
+12-12 02:25:02.731 D/Task4Analytics( 7927): SideEffect run 5: Analytics.userType = premium
+12-12 02:25:05.145 D/Task4Analytics( 7927): SideEffect run 6: Analytics.userType = free

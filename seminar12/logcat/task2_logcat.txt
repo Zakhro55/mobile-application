@@ -1,0 +1,6 @@
+12-12 02:20:35.680 D/Task2Snackbar(31512): tap 3: showSnackbar called
+12-12 02:20:36.764 D/Task2Snackbar(31512): tap 3: cancelled because the screen left
+12-12 02:20:50.643 D/Task2Snackbar(31512): tap 1: showSnackbar called
+12-12 02:20:51.185 D/Task2Snackbar(31512): tap 2: showSnackbar called
+12-12 02:20:54.690 D/Task2Snackbar(31512): tap 1: snackbar finished (Dismissed)
+12-12 02:20:58.725 D/Task2Snackbar(31512): tap 2: snackbar finished (Dismissed)

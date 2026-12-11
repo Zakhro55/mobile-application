@@ -1,0 +1,68 @@
+12-12 02:25:30.148 D/Task5Scroll( 7927): derivedStateOf variant recomposition 1
+12-12 02:25:30.148 D/Task5Scroll( 7927): direct read variant recomposition 1
+12-12 02:25:35.146 D/Task5Scroll( 7927): analytics event 1: scrolled past the first item
+12-12 02:25:35.170 D/Task5Scroll( 7927): derivedStateOf variant recomposition 2
+12-12 02:25:35.170 D/Task5Scroll( 7927): direct read variant recomposition 2
+12-12 02:25:35.447 D/Task5Scroll( 7927): direct read variant recomposition 3
+12-12 02:25:35.862 D/Task5Scroll( 7927): direct read variant recomposition 4
+12-12 02:25:37.537 D/Task5Scroll( 7927): direct read variant recomposition 5
+12-12 02:25:37.955 D/Task5Scroll( 7927): direct read variant recomposition 6
+12-12 02:25:38.312 D/Task5Scroll( 7927): direct read variant recomposition 7
+12-12 02:25:38.675 D/Task5Scroll( 7927): direct read variant recomposition 8
+12-12 02:25:40.381 D/Task5Scroll( 7927): direct read variant recomposition 9
+12-12 02:25:40.772 D/Task5Scroll( 7927): direct read variant recomposition 10
+12-12 02:25:41.150 D/Task5Scroll( 7927): direct read variant recomposition 11
+12-12 02:25:41.505 D/Task5Scroll( 7927): direct read variant recomposition 12
+12-12 02:25:43.235 D/Task5Scroll( 7927): direct read variant recomposition 13
+12-12 02:25:43.612 D/Task5Scroll( 7927): direct read variant recomposition 14
+12-12 02:25:44.010 D/Task5Scroll( 7927): direct read variant recomposition 15
+12-12 02:25:44.359 D/Task5Scroll( 7927): direct read variant recomposition 16
+12-12 02:25:48.440 D/Task5Scroll( 7927): direct read variant recomposition 17
+12-12 02:25:48.761 D/Task5Scroll( 7927): direct read variant recomposition 18
+12-12 02:25:49.135 D/Task5Scroll( 7927): direct read variant recomposition 19
+12-12 02:25:49.488 D/Task5Scroll( 7927): direct read variant recomposition 20
+12-12 02:25:51.226 D/Task5Scroll( 7927): direct read variant recomposition 21
+12-12 02:25:51.606 D/Task5Scroll( 7927): direct read variant recomposition 22
+12-12 02:25:52.005 D/Task5Scroll( 7927): direct read variant recomposition 23
+12-12 02:25:52.409 D/Task5Scroll( 7927): direct read variant recomposition 24
+12-12 02:25:53.944 D/Task5Scroll( 7927): direct read variant recomposition 25
+12-12 02:25:54.353 D/Task5Scroll( 7927): direct read variant recomposition 26
+12-12 02:25:54.731 D/Task5Scroll( 7927): direct read variant recomposition 27
+12-12 02:25:55.113 D/Task5Scroll( 7927): direct read variant recomposition 28
+12-12 02:25:56.808 D/Task5Scroll( 7927): direct read variant recomposition 29
+12-12 02:25:57.167 D/Task5Scroll( 7927): direct read variant recomposition 30
+12-12 02:25:57.601 D/Task5Scroll( 7927): derivedStateOf variant recomposition 3
+12-12 02:25:57.601 D/Task5Scroll( 7927): direct read variant recomposition 31
+12-12 02:26:05.268 D/Task5Scroll( 7927): analytics event 2: scrolled past the first item
+12-12 02:26:05.288 D/Task5Scroll( 7927): derivedStateOf variant recomposition 4
+12-12 02:26:05.288 D/Task5Scroll( 7927): direct read variant recomposition 32
+12-12 02:26:05.628 D/Task5Scroll( 7927): direct read variant recomposition 33
+12-12 02:26:06.039 D/Task5Scroll( 7927): direct read variant recomposition 34
+12-12 02:26:07.650 D/Task5Scroll( 7927): direct read variant recomposition 35
+12-12 02:26:08.013 D/Task5Scroll( 7927): direct read variant recomposition 36
+12-12 02:26:08.434 D/Task5Scroll( 7927): direct read variant recomposition 37
+12-12 02:26:08.802 D/Task5Scroll( 7927): direct read variant recomposition 38
+12-12 02:26:10.508 D/Task5Scroll( 7927): direct read variant recomposition 39
+12-12 02:26:10.866 D/Task5Scroll( 7927): direct read variant recomposition 40
+12-12 02:26:11.213 D/Task5Scroll( 7927): direct read variant recomposition 41
+12-12 02:26:11.602 D/Task5Scroll( 7927): direct read variant recomposition 42
+12-12 02:26:13.270 D/Task5Scroll( 7927): direct read variant recomposition 43
+12-12 02:26:13.727 D/Task5Scroll( 7927): direct read variant recomposition 44
+12-12 02:26:14.073 D/Task5Scroll( 7927): direct read variant recomposition 45
+12-12 02:26:14.456 D/Task5Scroll( 7927): direct read variant recomposition 46
+12-12 02:26:18.815 D/Task5Scroll( 7927): direct read variant recomposition 47
+12-12 02:26:19.285 D/Task5Scroll( 7927): direct read variant recomposition 48
+12-12 02:26:19.577 D/Task5Scroll( 7927): direct read variant recomposition 49
+12-12 02:26:19.916 D/Task5Scroll( 7927): direct read variant recomposition 50
+12-12 02:26:21.619 D/Task5Scroll( 7927): direct read variant recomposition 51
+12-12 02:26:22.028 D/Task5Scroll( 7927): direct read variant recomposition 52
+12-12 02:26:22.439 D/Task5Scroll( 7927): direct read variant recomposition 53
+12-12 02:26:24.204 D/Task5Scroll( 7927): direct read variant recomposition 54
+12-12 02:26:24.602 D/Task5Scroll( 7927): direct read variant recomposition 55
+12-12 02:26:24.990 D/Task5Scroll( 7927): direct read variant recomposition 56
+12-12 02:26:25.410 D/Task5Scroll( 7927): direct read variant recomposition 57
+12-12 02:26:27.083 D/Task5Scroll( 7927): direct read variant recomposition 58
+12-12 02:26:27.471 D/Task5Scroll( 7927): direct read variant recomposition 59
+12-12 02:26:27.851 D/Task5Scroll( 7927): direct read variant recomposition 60
+12-12 02:26:28.304 D/Task5Scroll( 7927): derivedStateOf variant recomposition 5
+12-12 02:26:28.304 D/Task5Scroll( 7927): direct read variant recomposition 61
